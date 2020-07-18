@@ -32,7 +32,8 @@ If the pop up does not appear the same list can be found by pressing 'Ctrl+Shift
 
 ![image](https://user-images.githubusercontent.com/14899798/87857207-c8c47c80-c8d9-11ea-833e-74015cd9eeff.png)
 
-* Functions and other objects can be quickly documented by typing '/** + Enter', this will create a comment template that can be filled in to give a brief description of the fuction and all of it's parameters and return value
+* Functions and other objects can be quickly documented by typing '/** + Enter', this will create a comment template that can be filled in to give a brief description of the function and all of it's parameters and return value
+* GitHub pull requests can be reviewed by clicking on the GitHub tab on the left bar, signing in, going to pull requests->All or Assigned to me. The changed files can be seen by expanding the pull request and opened as a diff in vscode by clicking. Right clicking on a file will allow you to view the original or modified file in VS Code. Comments can be added by clicking on the white vertical bar beside the line numbers.
 
 # Latex in VS Code
 * First ensure docker is running (it's used to manage the Latex compiler so it does not need to be installed locally)
