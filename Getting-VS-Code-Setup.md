@@ -8,6 +8,7 @@ Download and install the following software:
 1. Checkout the 'Code' or 'Report' branch (right click on branch name under LOCAL on the left panel in GitKraken and select Checkout)
 
 ![Annotation 2020-07-18 090937](https://user-images.githubusercontent.com/14899798/87856838-9f562180-c8d6-11ea-89a1-9bef2c372ed2.png)
+
 2. Open the project folder in VS Code (Ctrl+O then select the ECE299DesingProject folder)
 3. A pop up should appear at the bottom right of the screen that says 'This Workspace has extension recommendations', click 'Install All'
 
@@ -17,7 +18,7 @@ If the pop up does not appear the same list can be found by pressing 'Ctrl+Shift
 
 ![image](https://user-images.githubusercontent.com/14899798/87857010-0cb68200-c8d8-11ea-9320-41510e109e29.png)
 
-4. **vs code should now be configured*
+4. **vs code should now be configured**
 
 
 
